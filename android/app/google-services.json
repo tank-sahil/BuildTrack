@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1093593599766",
+    "project_id": "buildtrack-5963c",
+    "storage_bucket": "buildtrack-5963c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1093593599766:android:f043224e2f063caa5a4a37",
+        "android_client_info": {
+          "package_name": "com.example.build_track"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEhB9ce1YmHnwE4BWlTCPTEiKkHZC7WBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
