@@ -1,0 +1,3 @@
+  static const String _serviceId = 'service_p615kbb';
+  static const String _templateId = 'template_ie8jpss';
+  static const String _publicKey = '1593noKk8xHBoPjIZ';
